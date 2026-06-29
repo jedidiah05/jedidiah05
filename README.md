@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Jedidiah 👋
 
-<!--
-**jedidiah05/jedidiah05** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an aspiring Data Analyst and International IT Management student, stepping out of my comfort zone one line of code at a time.
 
-Here are some ideas to get you started:
+### 🌱 Currently Learning
+- 🐍 Python
+- 📊 Excel
+- 🗄️ SQL
+- 📈 Power BI
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💡 Interests
+- Data Analytics
+- Problem Solving
+- Business Intelligence
+
+> "Every expert was once a beginner. More to come. 🚀"
